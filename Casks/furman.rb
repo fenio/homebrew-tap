@@ -1,13 +1,13 @@
 cask "furman" do
-  version "0.4.0"
+  version "0.4.1"
 
   on_arm do
-    sha256 "2a78ec37ebec9773166753895caea131a19e0831938bbc1bc4774c2081f3dea9"
+    sha256 "1fea83a9a948e70545b82e5528b2a5deeef0d7477c4e1118654940eef52cb5f2"
     url "https://github.com/fenio/furman/releases/download/v#{version}/Furman_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "0119a8e5bd2d65b814910a9e6db8f9d183ca3817230fd6394ebcf608c556aad6"
+    sha256 "433941d916ad3671d5e97c2eb03ff22549c85e04b60e0b7f8f156a0d9b3de5e3"
     url "https://github.com/fenio/furman/releases/download/v#{version}/Furman_#{version}_x64.dmg"
   end
 
