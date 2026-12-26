@@ -1,6 +1,6 @@
 cask "anylinuxfs-gui" do
-  version "0.8.3"
-  sha256 "74f96ee058c14a720471209cd3a25eb1d56fca04eaca9835a8d1ac833d89576e"
+  version "0.8.4"
+  sha256 "95ecb446b48bff5a4e9417096cd98ddb56e5f0a1cad6b0f3fcb01bb2e1312d97"
 
   url "https://github.com/fenio/anylinuxfs-gui/releases/download/v#{version}/anylinuxfs-gui_#{version}_aarch64.dmg"
   name "anylinuxfs GUI"
