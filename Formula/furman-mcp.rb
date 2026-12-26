@@ -1,16 +1,16 @@
 class FurmanMcp < Formula
   desc "MCP server for S3 and SFTP operations (Furman)"
   homepage "https://github.com/fenio/furman"
-  version "0.4.3"
+  version "0.4.4"
   license "GPL-3.0-only"
 
   on_arm do
     url "https://github.com/fenio/furman/releases/download/v#{version}/furman-mcp-aarch64-apple-darwin"
-    sha256 "112c236b3fe489a099fe88a7eac8a1bc5aad0c6d6b5ad587c2ceaf38cde939e6"
+    sha256 "0fa460d78c854a50f7bdc301d5ee249db783e85fdcf34601bbded4ce38de4bb9"
   end
   on_intel do
     url "https://github.com/fenio/furman/releases/download/v#{version}/furman-mcp-x86_64-apple-darwin"
-    sha256 "b47095180acfca02ead13595c14f8a3cbcd4a837e11392ffc73efc30d0cc9050"
+    sha256 "eff0736606fa7a57e08371db3b65934acc7e82a9738cdf7c96034267ac72fb5d"
   end
 
   def install
