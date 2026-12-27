@@ -5,6 +5,11 @@ class Zod < Formula
   sha256 "14775042d2bb43f8edb33cb9b5bba7bfd117083edd8b281a406084074ffac4a8"
   license "GPL-3.0-or-later"
 
+  bottle do
+    root_url "https://github.com/fenio/homebrew-tap/releases/download/bottle-zod-0.5.3"
+    sha256 arm64_sequoia: "9c84f57d7038232d51912ee7e6a80f977a61442b996f30f8f8634910b932a8fa"
+  end
+
   depends_on "cmake" => :build
   depends_on "pkg-config" => :build
   depends_on "sdl3"
