@@ -74,7 +74,7 @@ jobs:
           # brew writes filenames with a double dash; the canonical name uses one
           for f in "$FORMULA"--*.bottle.tar.gz; do mv "$f" "${f/--/-}"; done
           gh release upload "$REL" "$FORMULA"-*.bottle.tar.gz --repo "$GITHUB_REPOSITORY" --clobber
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: bottle-json-${{ matrix.os }}
           path: |
@@ -85,7 +85,7 @@ jobs:
     needs: build
     runs-on: macos-15
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           pattern: bottle-json-*
           merge-multiple: true
